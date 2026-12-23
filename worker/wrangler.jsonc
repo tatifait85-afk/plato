@@ -6,13 +6,16 @@
   "main": "src/index.js",
   "compatibility_date": "2026-11-08",
 
+  // Sin dirección pública: solo lo llama el Worker "saludintegral" por un enlace interno.
+  "workers_dev": false,
+  "preview_urls": false,
+
   "vars": {
     // Modelo de Gemini (no es secreto). Se puede cambiar aquí sin tocar el código.
-    "GEMINI_MODEL": "gemini-3.8-flash",
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
     // Orígenes del sitio que pueden llamar a este Worker, separados por coma
     // (ejemplo de formato: "https://dominio-del-sitio.com").
-    // Vacío = ningún navegador externo puede llamarlo (las pruebas con curl sí funcionan).
-    "ALLOWED_ORIGINS": ""
+    "ALLOWED_ORIGINS": "https://saludintegral.site,https://www.saludintegral.site"
   },
 
   // Límite de solicitudes por dirección IP (Cloudflare Rate Limiting).

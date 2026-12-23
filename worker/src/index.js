@@ -15,7 +15,7 @@
 const GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 const MAX_BODY_BYTES = 16 * 1024; // tamaño máximo del cuerpo de la solicitud
 const MAX_PROMPT_CHARS = 4000; // longitud máxima del texto enviado
-const MAX_OUTPUT_TOKENS = 4096;
+const MAX_OUTPUT_TOKENS = 8192;
 const GEMINI_TIMEOUT_MS = 25000;
 
 const SYSTEM_INSTRUCTION = {
